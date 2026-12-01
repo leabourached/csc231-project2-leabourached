@@ -1,0 +1,136 @@
+FERN & THE FADING FLAME
+
+Project 3 — Story, emotional direction and level planning
+
+Planning notes | December 2026
+
+STATUS: Main narrative direction established. Exact dialogue, level layouts, boss attacks, visual designs and implementation details remain open. No development or asset generation has been started as part of this plan.
+
+1. Core story and world lore
+
+Fern is a young fox guardian from a long line of forest guardians. He enters the forest to fulfill the responsibility passed down through his family: rescue the scattered Pyrkas and restore the extinguished sacred shrines. His father has gone missing, something that already weighs heavily on him, but Fern does not initially realize that his father’s disappearance is connected to the disturbance in the forest.
+
+As Fern travels deeper, he finds personal belongings, familiar markings, statues of his ancestors and ancient engraved writings. These clues gradually suggest that the shrines were not simply built to keep the forest safe: together, their flames maintain an ancient seal imprisoning an entity beneath the forest’s heart.
+
+The entity, provisionally called the Ancient Hunger, feeds on light. Fern’s father discovered its existence and believed he could destroy the corruption permanently. He ventured into the forest’s heart alone, underestimated its power and was swallowed into the corruption. His attempt disturbed the ancient seal, allowing the Hunger to feed on the forest’s light. The shrines began extinguishing, the frightened Pyrkas fled, shadow creatures resurfaced and black corruption spread through the roots.
+
+Fern does not know this full truth until the finale. He gradually connects the clues, learns that his ancestors knew about the seal and discovers a sacred part of the forest he never knew existed: its heart. There, the spirits are at their strongest. An enormous eye opens in the sky, revealing that the corruption is conscious and aware of his arrival. It attempts to obstruct his path before he reaches its physical manifestation.
+
+Fern confronts the Ancient Hunger and is inevitably overwhelmed during the fight. The Pyrkas he rescued return to heal him, reignite his lantern and empower him. They have sensed his determination, kindness and pure heart. With their help, Fern defeats the boss and seals it away again, ending the spread of corruption. His father emerges alive from the dissolving corruption, and the two reunite. The eye disappears from the sky.
+
+2. Themes and Fern’s personality
+
+The central message: courage does not mean facing everything alone. Fern’s father failed because he tried to carry the responsibility alone. Fern succeeds because of the bonds he forms along the way. The Pyrkas are not merely collectibles or sources of power: they are living companions whom Fern protects, and who choose to protect him in return.
+
+Fern should be a likeable, compassionate, curious young fox. He can be slightly awkward, occasionally funny and genuinely frightened, but keeps going anyway. His bravery comes from acting despite fear. Show his kindness by having him reassure frightened Pyrkas, speak to them, apologize when appropriate and protect them. Small personal moments and internal monologues should make the player attached to him before the boss fight.
+
+Example nervous dialogue (optional): “Well… that’s not terrifying at all.” “Come on, Fern. You’re a guardian. Guardians don’t get scared.” “…They probably do, actually.”
+
+Emotional progression: hope and curiosity (Level 1) → doubt and unease (Level 2) → dread and determination (Level 3) → apparent loss (boss defeat) → hope and empowerment (Pyrka rescue) → relief, reunion and warmth (ending).
+
+3. Chapter I — The Fading Forest
+
+Emotion: Curiosity and hope. Narrative question: Where is Dad? Visual identity: Familiar moonlit forest, muted greens, moss, warm golden shrine lights; beautiful but increasingly unsettling. Retain and improve the existing Project 2 level rather than rebuilding it from scratch. Gameplay identity: Exploration, running, double jumping, combat, collecting Pyrkas and restoring shrines. Existing mechanics form the foundation.
+
+Proposed progression: 1. Forest entrance: introductory dialogue about Fern’s role and his missing father. His initial mission is restoring the shrines. 2. Familiar territory: rescue Pyrkas, fight shadow creatures and restore shrines. Introduce Fern’s caring personality. 3. Father’s trail: discover familiar markings or a personal belonging caught on thorns. 4. Dangerous territory: more enemies, harder platforming and visible signs of corruption. 5. Final shrine: restoring the local flames does not stop the corruption. Fern suspects the events are connected and follows the trail deeper.
+
+Interactive discoveries: - Guardian statue: introduces Fern’s ancestors, his father and their legacy. - Familiar markings on a tree: suggests his father passed through recently; childhood markings are a possible personal touch. - Personal belonging or torn cloak fabric: confirms his father’s presence. - Corrupted shrine: suggests the extinguished flames are not a natural occurrence. - Ancient engraving: first cryptic reference to something sealed away.
+
+Example discovery dialogue: “Wait…” “I recognize this fabric.” “Dad?” “…You were here.”
+
+Proposed ending dialogue: “Dad disappeared, the Pyrkas scattered, and now the shrines are going dark…” “What if it wasn’t a coincidence?” “What were you looking for out here, Dad?”
+
+Fern ends the chapter hopeful but increasingly suspicious. He has evidence of his father’s trail, not an answer to the mystery.
+
+4. Chapter II — The Forgotten Sanctuary
+
+Emotion: Suspicion and unease. Narrative question: What were the guardians hiding? Visual identity: Older, unfamiliar forest ruins; deep teal, muted blue-green stone, ancient statues, engraved walls, roots, forgotten structures and mechanisms. Possible waterfalls and glowing runes. More vertical than Level 1, descending into an ancient sanctuary. Gameplay identity: Lantern revelation, hidden platforms, elevators and environmental puzzles combined with familiar combat and platforming.
+
+Fern discovers that his ancestors possessed knowledge that has since been lost. The sacred shrines maintain an ancient seal. He does not yet know exactly what the Hunger is or what happened to his father.
+
+New mechanic — Lantern revelation: Fern reaches a seemingly impossible gap. The game freezes, the background blurs and Fern’s portrait appears. His lantern reacts strangely to something hidden in the darkness. “Huh? My lantern’s never done that before…” “Is there something out there?” “Maybe a little more light will help.” The player regains control and raises the lantern to reveal a hidden platform. Later applications include hidden bridges, elevators, mechanisms, passages and possibly secret inscriptions. Platforms could remain active for a few seconds after illumination so Fern can jump across. Introduce the mechanic safely, then combine it with enemies, moving platforms and more demanding jumps.
+
+Proposed progression: 1. Sanctuary entrance: Fern recognizes symbols from childhood. 2. Impossible gap: dialogue hints at the new lantern ability. 3. Ancient elevators: activate mechanisms to travel between areas. 4. Forgotten chamber: discover murals and engravings about the ancient seal. 5. Father’s journal or trail: learn that his father deliberately traveled toward the forest’s heart. Discover the entrance to an unknown region.
+
+Example engraved writings: “Beneath the roots, the Hunger sleeps.” “Let the sacred flames never fade.” “Should the seal be broken, the darkness shall awaken.”
+
+Possible interactive objects: ancient mural revealing an imprisoned entity, damaged shrine suggesting the seal was disturbed, father’s journal hinting at his discovery, abandoned guardian lanterns and hidden inscriptions.
+
+Example dialogue: “A prison?” “But Dad always said the shrines were there to keep us safe…” “What else didn’t you tell me?”
+
+The chapter ends with Fern discovering a passage leading somewhere he has never been before.
+
+5. Chapter III — The Heart of the Forest
+
+Emotion: Dread and determination. Narrative question: What happened to Dad? Visual identity: Sacred but heavily corrupted forest core. Enormous trees, unnaturally twisted roots, dark purple and red tones, pulsing corruption, strange sky and powerful spirits. The forest should feel alive and hostile, almost as though it has a heartbeat. Gameplay identity: Reactive corruption, mastery of earlier abilities and the final confrontation.
+
+Fern has lived beside the forest his entire life but has never seen this place and did not know the forest had a core. “Where… am I?” “I’ve lived beside this forest my entire life.” “How could I not know this place existed?”
+
+The eye reveal: The atmosphere changes. Music fades, wind stops and the camera slowly moves upward. An enormous eye opens in the sky. Fern’s small warm lantern contrasts against the vast watching eye. The corruption is aware of his arrival in the most sacred part of the forest. “That’s… not the moon.” “It knows I’m here.”
+
+The eye is an extension of the Ancient Hunger’s consciousness, not just decoration. Proposed gameplay reactions: - Corrupted roots grow across passages. - Platforms become covered in darkness. - Shadow creatures become more aggressive. - The eye occasionally glows before triggering a telegraphed environmental attack. - The environment pulses as though it has a heartbeat.
+
+Potential new mechanic — Reactive corruption / purification: Fern uses his lantern to temporarily repel living corruption, clear blocked paths and cross before the roots grow back. Combine this with hidden platforms, elevators, enemies and double jumps. The boss can later use the same type of corruption, allowing the player to apply what they learned to expose its vulnerable core. Exact timing and rules remain undecided.
+
+Proposed progression: 1. Arrival in the unfamiliar core and cinematic eye reveal. 2. Living darkness: learn to clear corrupted passages. 3. Final platforming challenge: combine earlier mechanics with reactive corruption. 4. Father’s abandoned lantern or final clue: confirm that he reached the heart. The full truth is reserved for the ending. 5. Boss arena: confront the physical manifestation of the Ancient Hunger.
+
+6. Final boss — The Ancient Hunger
+
+The boss is the physical manifestation of the corruption; the sky eye is an extension of its consciousness. It feeds on light. Potential appearance: enormous unnatural mass of darkness, twisted roots, hollow eyes and shifting tendrils, possibly a corrupted ancient tree. Exact appearance remains undecided.
+
+Phase I — The confrontation Fern fights with his normal abilities. Possible attacks: tendrils, shadow projectiles and corrupted ground. Use double jumping, staff combat, lantern illumination, hidden platforms and purification as appropriate. Attacks should have readable warnings. Exact patterns remain to be designed.
+
+Phase II — The fallen guardian At a predetermined point, the boss overwhelms Fern regardless of how well the player is fighting. This is a scripted near-death event, not an ordinary gameplay death. It happens once; ordinary deaths still use the normal death/checkpoint system. Possible cinematic sequence: Fern is thrown across the arena, his lantern falls beside him, its flame extinguishes, the music stops, the HUD disappears, and Fern struggles to stand before collapsing. The player believes he is dying. An injured, exhausted portrait appears. The screen may slowly darken. “I’m sorry, Dad…” “I tried.”
+
+Phase III — The light returns A single Pyrka appears beside Fern, then another, until the arena fills with the golden light of the spirits he rescued. They heal him, reignite his lantern and empower him. His cloak moves again; his lantern shines brighter than ever. Music returns triumphantly, potentially with a powerful version of Fern’s theme. “Little ones…?” “You shouldn’t be here. It’s dangerous.” “…You came for me?” For the first time, the corruption retreats from Fern. Possible boost: restored health, brighter lantern, stronger attacks or an enhanced purification ability. Exact boost remains undecided.
+
+Phase IV — The final seal The player regains control and fights the final phase using the empowered lantern. Fern weakens the Hunger and seals it away with the Pyrkas’ help. The Pyrkas give Fern another chance; they do not win the fight for him. The final challenge should combine the skills learned throughout the three levels.
+
+7. Ending — Father’s return
+
+After the final seal is restored, the boss disintegrates, the eye in the sky closes and disappears, and the corrupted roots lose their dark glow. Among the dissolving shadows, a familiar figure emerges: Fern’s father, alive. Fern stands still, unable to believe what he sees.
+
+Fern: “…Dad?” Father: “Fern?” Fern: “I found you.”
+
+His father explains that he discovered the Ancient Hunger and believed he could destroy it permanently. He underestimated its power. The Hunger swallowed him into the corruption, disturbed the ancient seal and began feeding on the forest’s light. His attempt to protect the forest unintentionally endangered it.
+
+Father: “I thought I could defeat it alone.” Fern: “I thought I had to, too.” Father: “But you weren’t alone, were you?”
+
+The Pyrkas gather around them. His father explains that they sensed Fern’s determination, kindness and pure intentions. Fern did not treat them as sources of power; he cared for them, and they chose to protect him in return. Together they achieved what his father could not accomplish alone.
+
+Possible final cinematic: golden light travels through the roots, darkness recedes, the forest’s colors return and flowers begin opening. Fern and his father walk home together as sunlight filters through the forest. For the first time in the game, there is daylight. Fade to the title / ending screen.
+
+8. Interactive storytelling and dialogue presentation
+
+Use a reusable dialogue system across all three levels. At key moments gameplay freezes, the background blurs or darkens and a large expressive portrait of Fern appears. Fern’s internal monologue reveals his personality, thoughts and feelings while guiding the player. Portrait expressions could include curious, nervous, sad, determined, injured and relieved. Optional typewriter text, subtle dialogue sound, music ducking, portrait fades, continue/skip controls.
+
+Mandatory discoveries should be automatic triggers so every player understands the main story and new mechanics. Optional interactions (proposed E key) reward exploration without forcing the player to read every clue. Keep mandatory dialogue short, skippable and avoid replaying it after every ordinary death.
+
+Interactive object ideas: guardian statues, ancient inscriptions and murals, familiar tree markings, torn cloak fabric, corrupted roots, damaged shrines, frightened Pyrkas, abandoned lanterns, father’s journal, ancient mechanisms and quiet resting spots. Each should reveal character, story or gameplay information rather than being filler.
+
+Possible additional mystery thread (not confirmed): father’s trail markings gradually change from ordinary clues to warnings, suggesting he did not want Fern to reach the heart.
+
+9. Story consistency — explanations and open questions
+
+-   Why did the shrines extinguish? The disturbed seal allowed the Hunger to consume their light.
+-   Why did the Pyrkas flee? They sensed the awakening entity.
+-   Why did shadow creatures resurface? The weakened seal allowed corruption to spread.
+-   Why did Fern not know about the heart? Knowledge of its location may have been lost or deliberately concealed. Exact reason is open.
+-   Why is his father alive? He was trapped within the corruption rather than killed.
+-   Why does the Hunger stop spreading? Fern and the Pyrkas restore and strengthen the original seal. Exact rules of the seal are open.
+-   Why do the Pyrkas save Fern? They developed a genuine bond with him, sensing his determination and pure heart.
+-   What does the sky eye mean? The Hunger is conscious, watches Fern and tries to prevent him reaching its physical form. It disappears when the boss is sealed.
+
+10. Practical level development plan
+
+Reuse the existing Fern controller, animations, combat, Pyrkas, shrines, enemies, lighting, camera, audio and UI wherever possible. Improve the existing Level 1 rather than replacing it. Create two new hand-built tilemaps with distinct environments. Build one reusable dialogue and interaction system. Add hidden platforms and elevators, reactive corruption hazards, the boss and its scripted sequence, new environmental assets and expressive portraits. Also implement level selection, saved progress and separate music/SFX settings for the full game.
+
+Suggested first-time gameplay targets: Level 1 around 3 minutes; Level 2 around 4 minutes; Level 3 around 5 minutes including the finale. Verify with first-time playtesters and adjust. These are planning targets, not measured durations.
+
+Design each level around its own visual, gameplay and narrative identity. Level 1 teaches and establishes; Level 2 introduces and develops; Level 3 combines and tests. Avoid making the three levels identical platforming courses with different backgrounds.
+
+11. Remaining creative decisions
+
+Main story direction: Fern’s father survives and is rescued; the Ancient Hunger is sealed; the eye disappears; the Pyrkas save and empower Fern. These are the user’s established ideas.
+
+Still to brainstorm: exact boss appearance, attacks and phase transitions; final boost; precise seal lore and reason the heart was hidden; exact interactive objects and their placement; tilemap layouts and platforming challenges; art and audio direction; final dialogue and cinematics. Chapter names and example lines are working proposals, not final decisions.
