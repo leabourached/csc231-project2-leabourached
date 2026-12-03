@@ -1,4 +1,4 @@
-
+using System.Collections;
 using UnityEngine;
 using TMPro;
 
@@ -7,6 +7,9 @@ public class LevelEnd : MonoBehaviour
     [Header("Victory UI")]
     [SerializeField] private GameObject levelCompletePanel;
     [SerializeField] private TMP_Text requirementMessage;
+
+    [Header("Ending Dialogue")]
+    public DialogueManager.DialogueLine[] endingDialogue;
 
     private ShrineCheckpoint[] shrines;
     private bool levelCompleted;
@@ -68,8 +71,17 @@ public class LevelEnd : MonoBehaviour
             return;
         }
 
+        if (DialogueManager.Instance != null &&
+            DialogueManager.Instance.IsDialogueActive)
+            return;
+
         levelCompleted = true;
 
+        StartCoroutine(CompleteLevel(player));
+    }
+
+    private IEnumerator CompleteLevel(PlayerHealth player)
+    {
         PlayerController controller =
             player.GetComponent<PlayerController>();
 
@@ -87,6 +99,25 @@ public class LevelEnd : MonoBehaviour
 
         if (requirementMessage != null)
             requirementMessage.gameObject.SetActive(false);
+
+        DialogueManager dialogue = DialogueManager.Instance;
+
+        if (dialogue != null &&
+            endingDialogue != null &&
+            endingDialogue.Length > 0)
+        {
+            dialogue.StartDialogue(endingDialogue);
+
+            yield return new WaitUntil(
+                () => !dialogue.IsDialogueActive
+            );
+        }
+
+        if (controller != null)
+            controller.enabled = false;
+
+        if (body != null)
+            body.linearVelocity = Vector2.zero;
 
         AudioManager.Instance?.PlayVictory();
 
