@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.InputSystem;
@@ -27,6 +26,10 @@ public class GameUI : MonoBehaviour
     [Header("Victory UI")]
     [SerializeField] private GameObject levelCompletePanel;
 
+    [Header("Level Progression")]
+    [SerializeField] private int currentLevelNumber = 1;
+    [SerializeField] private string nextLevelSceneName = "Level2";
+
     [Header("Pause Menu")]
     [SerializeField] private GameObject pausePanel;
     [SerializeField] private string introSceneName = "IntroScreen";
@@ -45,6 +48,7 @@ public class GameUI : MonoBehaviour
 
     private PlayerController playerController;
     private bool isPaused;
+    private bool isChangingLevel;
 
     private void Start()
     {
@@ -90,7 +94,11 @@ public class GameUI : MonoBehaviour
 
     private void Update()
     {
-        if (Keyboard.current == null)
+        if (Keyboard.current == null || isChangingLevel)
+            return;
+
+        if (DialogueManager.Instance != null &&
+            DialogueManager.Instance.IsDialogueActive)
             return;
 
         if (Keyboard.current.escapeKey.wasPressedThisFrame)
@@ -104,7 +112,7 @@ public class GameUI : MonoBehaviour
 
     public void PauseGame()
     {
-        if (isPaused || pausePanel == null)
+        if (isPaused || pausePanel == null || isChangingLevel)
             return;
 
         if (playerHealth != null && playerHealth.IsDead)
@@ -156,10 +164,52 @@ public class GameUI : MonoBehaviour
         }
     }
 
+    public void ContinueToNextLevel()
+    {
+        if (isChangingLevel)
+            return;
+
+        if (levelCompletePanel == null ||
+            !levelCompletePanel.activeInHierarchy)
+            return;
+
+        if (string.IsNullOrEmpty(nextLevelSceneName) ||
+            !Application.CanStreamedLevelBeLoaded(nextLevelSceneName))
+        {
+            Debug.LogError(
+                "Next level scene is missing from the Build Profiles scene list: "
+                + nextLevelSceneName);
+
+            return;
+        }
+
+        isChangingLevel = true;
+
+        int highestUnlocked =
+            PlayerPrefs.GetInt("HighestUnlockedLevel", 1);
+
+        PlayerPrefs.SetInt(
+            "HighestUnlockedLevel",
+            Mathf.Max(highestUnlocked, currentLevelNumber + 1));
+
+        PlayerPrefs.SetInt(
+            "LevelCompleted_" + currentLevelNumber, 1);
+
+        PlayerPrefs.Save();
+
+        ShrineCheckpoint.ResetProgress();
+        DialogueTrigger.ResetAllTriggers();
+
+        Time.timeScale = 1f;
+
+        SceneManager.LoadScene(nextLevelSceneName);
+    }
+
     public void RestartLevel()
     {
         Time.timeScale = 1f;
         ShrineCheckpoint.ResetProgress();
+        DialogueTrigger.ResetAllTriggers();
 
         SceneManager.LoadScene(
             SceneManager.GetActiveScene().buildIndex);
@@ -169,6 +219,7 @@ public class GameUI : MonoBehaviour
     {
         Time.timeScale = 1f;
         ShrineCheckpoint.ResetProgress();
+        DialogueTrigger.ResetAllTriggers();
 
         SceneManager.LoadScene(introSceneName);
     }

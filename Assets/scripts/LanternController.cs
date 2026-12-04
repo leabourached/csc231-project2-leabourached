@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
 using System.Collections;
@@ -13,6 +12,9 @@ public class LanternController : MonoBehaviour
     [SerializeField] private float radiusMultiplier = 1.4f;
     [SerializeField] private float burstDuration = 0.5f;
     [SerializeField] private float lanternAttackRange = 3.5f;
+
+    [Header("Magical Platforms")]
+    [SerializeField] private float platformActivationRange = 5f;
 
     private float normalIntensity;
     private float normalRadius;
@@ -122,6 +124,12 @@ public class LanternController : MonoBehaviour
         if (hit)
             RestoreLantern();
 
+        // Activate nearby magical platforms.
+        LanternPlatform.ActivateNearby(
+            transform.position,
+            platformActivationRange
+        );
+
         if (lanternLight != null)
             burstRoutine = StartCoroutine(LightBurst());
     }
@@ -205,6 +213,14 @@ public class LanternController : MonoBehaviour
         Gizmos.DrawWireSphere(
             transform.position,
             lanternAttackRange
+        );
+
+        // Magical platform activation range.
+        Gizmos.color = Color.cyan;
+
+        Gizmos.DrawWireSphere(
+            transform.position,
+            platformActivationRange
         );
     }
 }

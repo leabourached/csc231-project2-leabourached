@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.Rendering.Universal;
@@ -51,7 +50,8 @@ public class ShrineCheckpoint : MonoBehaviour
             shrineAnimator = GetComponent<Animator>();
 
         if (shrineLight == null)
-            shrineLight = GetComponentInChildren<Light2D>(true);
+            shrineLight =
+                GetComponentInChildren<Light2D>(true);
 
         if (shrineAnimator != null)
             shrineAnimator.enabled = false;
@@ -90,7 +90,8 @@ public class ShrineCheckpoint : MonoBehaviour
             body.linearVelocity = Vector2.zero;
         }
 
-        Debug.Log("Fern respawned at shrine " + shrineID);
+        Debug.Log(
+            "Fern respawned at shrine " + shrineID);
     }
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -144,7 +145,6 @@ public class ShrineCheckpoint : MonoBehaviour
 
         ActivateVisuals(false);
 
-        // Play the shrine unlock sound once.
         AudioManager.Instance?.PlayShrineUnlock();
 
         Debug.Log("Shrine " + shrineID + " unlocked!");
@@ -179,7 +179,8 @@ public class ShrineCheckpoint : MonoBehaviour
             shrineAnimator.Update(0f);
 
             if (restoring &&
-                !shrineAnimator.GetCurrentAnimatorStateInfo(0).loop)
+                !shrineAnimator
+                .GetCurrentAnimatorStateInfo(0).loop)
             {
                 shrineAnimator.Play(state, 0, 0.9999f);
                 shrineAnimator.Update(0f);
@@ -200,6 +201,9 @@ public class ShrineCheckpoint : MonoBehaviour
 
             return;
         }
+
+        // Skip the cinematic introduction on death.
+        LevelIntro.SkipIntroOnRespawn();
 
         SceneManager.LoadScene(scene.buildIndex);
     }
