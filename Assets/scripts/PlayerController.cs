@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.InputSystem;
 using System.Collections.Generic;
@@ -48,6 +47,8 @@ public class PlayerController : MonoBehaviour
 
     private float originalScaleX;
     private float normalGravityScale;
+    private float ignoreElevatorUntil = -1f;
+    private readonly ContactPoint2D[] groundContacts = new ContactPoint2D[16];
 
     void Awake()
     {
@@ -114,8 +115,7 @@ public class PlayerController : MonoBehaviour
 
     void FixedUpdate()
     {
-        grounded = IsGrounded() &&
-            body.linearVelocity.y <= 0.05f;
+        grounded = IsGrounded();
 
         // Play landing audio only when returning to the ground.
         if (groundAudioInitialized && grounded && !wasGroundedForAudio)
@@ -210,6 +210,7 @@ public class PlayerController : MonoBehaviour
             AudioManager.Instance.PlayJump();
 
         jumpsUsed++;
+        ignoreElevatorUntil = Time.time + 0.18f;
         grounded = false;
 
         coyoteUntil = -1f;
@@ -326,8 +327,7 @@ public class PlayerController : MonoBehaviour
     {
         CancelAttack();
 
-        grounded = IsGrounded() &&
-            body.linearVelocity.y <= 0.05f;
+        grounded = IsGrounded();
 
         anim.SetBool("IsGrounded", grounded);
         anim.SetFloat("Speed", Mathf.Abs(moveInput));
@@ -365,21 +365,52 @@ public class PlayerController : MonoBehaviour
         if (groundCheck == null)
             return false;
 
-        Collider2D[] hits = Physics2D.OverlapCircleAll(
-            groundCheck.position,
-            groundCheckRadius
-        );
-
-        foreach (Collider2D hit in hits)
+        // Actual supporting contacts remain valid while a lift rises.
+        if (Time.time >= ignoreElevatorUntil)
         {
-            if (!hit.isTrigger &&
-                hit.attachedRigidbody != body &&
-                hit.CompareTag("Ground"))
+            int count = body.GetContacts(groundContacts);
+            for (int i = 0; i < count; i++)
             {
-                return true;
+                ContactPoint2D contact = groundContacts[i];
+                Collider2D surface = contact.collider;
+                Vector2 normal = contact.normal;
+                if (surface != null && surface.attachedRigidbody == body)
+                {
+                    surface = contact.otherCollider;
+                    normal = -normal;
+                }
+                if (surface != null && !surface.isTrigger &&
+                    surface.CompareTag("Ground") && normal.y > 0.5f &&
+                    surface.GetComponentInParent<MagicalElevator>() != null)
+                    return true;
             }
         }
 
+        Collider2D[] hits = Physics2D.OverlapCircleAll(
+            groundCheck.position, groundCheckRadius);
+
+        foreach (Collider2D hit in hits)
+        {
+            if (hit.isTrigger || hit.attachedRigidbody == body ||
+                !hit.CompareTag("Ground"))
+                continue;
+
+            if (hit.GetComponentInParent<MagicalElevator>() != null)
+            {
+                // Feet must be near the top, not underneath the one-way lift.
+                float top = hit.bounds.max.y;
+                float feet = groundCheck.position.y;
+                if (Time.time >= ignoreElevatorUntil &&
+                    feet >= top - groundCheckRadius &&
+                    feet <= top + groundCheckRadius)
+                    return true;
+                continue;
+            }
+
+            // Preserve the original stationary-platform behaviour.
+            if (body.linearVelocity.y <= 0.05f)
+                return true;
+        }
         return false;
     }
 

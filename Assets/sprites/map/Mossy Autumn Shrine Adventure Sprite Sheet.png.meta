@@ -319,7 +319,7 @@ TextureImporter:
         width: 196
         height: 71
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -328,6 +328,94 @@ TextureImporter:
       bones: []
       spriteID: 121957193e04dc14dae1ae19814c60ea
       internalID: -5432001602902082102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Autumn Shrine Adventure Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 354
+        width: 183
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e34240f27fba3d4ebfca8460ef7c3e7
+      internalID: 3692896479762781678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Autumn Shrine Adventure Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 354
+        width: 183
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69e641f021d92dd4782f65d12a767195
+      internalID: 7192526110282881034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Autumn Shrine Adventure Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 354
+        width: 183
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aa6dcf8f0bc1d0488e03f9f0bd9c3d3
+      internalID: 6891904448910913602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Autumn Shrine Adventure Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 354
+        width: 183
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deff11e073462384b8141291b9c8af8d
+      internalID: 9021316115155263448
       vertices: []
       indices: 
       edges: []
