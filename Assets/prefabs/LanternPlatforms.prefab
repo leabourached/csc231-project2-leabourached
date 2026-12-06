@@ -111,5 +111,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 050ec69c4ede0b841af4e6d6ffd49c1e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LanternPlatform
-  activeDuration: 8
+  activeDuration: 12
   platformVisual: {fileID: 0}
+  warningDuration: 3
+  pulseSpeed: 1.5
+  finalPulseSpeed: 3
+  minimumOpacity: 0.35
+  glowColor: {r: 1, g: 0.85, b: 0.55, a: 1}
