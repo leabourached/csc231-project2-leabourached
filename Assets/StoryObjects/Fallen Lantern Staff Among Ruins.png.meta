@@ -1,0 +1,522 @@
+fileFormatVersion: 2
+guid: 306a043d3a24c2d4581ac04fc0b243df
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -848207820415147067
+    second: Fallen Lantern Staff Among Ruins_0
+  - first:
+      213: 4660513249960987266
+    second: Fallen Lantern Staff Among Ruins_1
+  - first:
+      213: 8087788249410162881
+    second: Fallen Lantern Staff Among Ruins_2
+  - first:
+      213: -15507034350590629
+    second: Fallen Lantern Staff Among Ruins_3
+  - first:
+      213: -595338520102653640
+    second: Fallen Lantern Staff Among Ruins_4
+  - first:
+      213: -3865749542004998344
+    second: Fallen Lantern Staff Among Ruins_5
+  - first:
+      213: -3624525486098527557
+    second: Fallen Lantern Staff Among Ruins_6
+  - first:
+      213: -5271611148770245008
+    second: Fallen Lantern Staff Among Ruins_7
+  - first:
+      213: 2262608864300606475
+    second: Fallen Lantern Staff Among Ruins_8
+  - first:
+      213: -1154770061181786226
+    second: Fallen Lantern Staff Among Ruins_9
+  - first:
+      213: -3739100396649749079
+    second: Fallen Lantern Staff Among Ruins_10
+  - first:
+      213: 566699765204020687
+    second: Fallen Lantern Staff Among Ruins_11
+  - first:
+      213: 7501073311687967597
+    second: Fallen Lantern Staff Among Ruins_12
+  - first:
+      213: -6655401533351326417
+    second: Fallen Lantern Staff Among Ruins_13
+  - first:
+      213: -7115749437845049973
+    second: Fallen Lantern Staff Among Ruins_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 500
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fallen Lantern Staff Among Ruins_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 0
+        width: 1487
+        height: 974
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c362783b7f8a34f0800000000000000
+      internalID: -848207820415147067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen Lantern Staff Among Ruins_1
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 839
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a0deebb187da040800000000000000
+      internalID: 4660513249960987266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen Lantern Staff Among Ruins_2
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 695
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0dba8df889d3070800000000000000
+      internalID: 8087788249410162881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen Lantern Staff Among Ruins_3
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 127
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5563063f68e8cff0800000000000000
+      internalID: -15507034350590629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen Lantern Staff Among Ruins_4
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 73
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831bc2c25ceecb7f0800000000000000
+      internalID: -595338520102653640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen Lantern Staff Among Ruins_5
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 67
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fb92ee5491a5ac0800000000000000
+      internalID: -3865749542004998344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen Lantern Staff Among Ruins_6
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 69
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba4fb1264913bdc0800000000000000
+      internalID: -3624525486098527557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen Lantern Staff Among Ruins_7
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 83
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0768f83279977d6b0800000000000000
+      internalID: -5271611148770245008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen Lantern Staff Among Ruins_8
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 82
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04a94636c6666f10800000000000000
+      internalID: 2262608864300606475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen Lantern Staff Among Ruins_9
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 55
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e87e0026fbe69ffe0800000000000000
+      internalID: -1154770061181786226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen Lantern Staff Among Ruins_10
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 45
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a56b26fffb0c1cc0800000000000000
+      internalID: -3739100396649749079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen Lantern Staff Among Ruins_11
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 65
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd68471f625dd700800000000000000
+      internalID: 566699765204020687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen Lantern Staff Among Ruins_12
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 37
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6303514f6a291860800000000000000
+      internalID: 7501073311687967597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen Lantern Staff Among Ruins_13
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 31
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d0107319343a3a0800000000000000
+      internalID: -6655401533351326417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen Lantern Staff Among Ruins_14
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 29
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d6f8e4697cf3d90800000000000000
+      internalID: -7115749437845049973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fallen Lantern Staff Among Ruins_0: -848207820415147067
+      Fallen Lantern Staff Among Ruins_1: 4660513249960987266
+      Fallen Lantern Staff Among Ruins_10: -3739100396649749079
+      Fallen Lantern Staff Among Ruins_11: 566699765204020687
+      Fallen Lantern Staff Among Ruins_12: 7501073311687967597
+      Fallen Lantern Staff Among Ruins_13: -6655401533351326417
+      Fallen Lantern Staff Among Ruins_14: -7115749437845049973
+      Fallen Lantern Staff Among Ruins_2: 8087788249410162881
+      Fallen Lantern Staff Among Ruins_3: -15507034350590629
+      Fallen Lantern Staff Among Ruins_4: -595338520102653640
+      Fallen Lantern Staff Among Ruins_5: -3865749542004998344
+      Fallen Lantern Staff Among Ruins_6: -3624525486098527557
+      Fallen Lantern Staff Among Ruins_7: -5271611148770245008
+      Fallen Lantern Staff Among Ruins_8: 2262608864300606475
+      Fallen Lantern Staff Among Ruins_9: -1154770061181786226
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
