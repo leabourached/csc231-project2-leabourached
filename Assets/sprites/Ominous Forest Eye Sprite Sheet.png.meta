@@ -1,0 +1,894 @@
+fileFormatVersion: 2
+guid: eccce2f0bcce3d245baefde59716eb1f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5101392527146322681
+    second: Ominous Forest Eye Sprite Sheet_0
+  - first:
+      213: 5899466245039883216
+    second: Ominous Forest Eye Sprite Sheet_1
+  - first:
+      213: -5285874175701659145
+    second: Ominous Forest Eye Sprite Sheet_2
+  - first:
+      213: 7400005924419308909
+    second: Ominous Forest Eye Sprite Sheet_3
+  - first:
+      213: -7660036610456906314
+    second: Ominous Forest Eye Sprite Sheet_4
+  - first:
+      213: 3621974176094905125
+    second: Ominous Forest Eye Sprite Sheet_5
+  - first:
+      213: -2065133848767499121
+    second: Ominous Forest Eye Sprite Sheet_6
+  - first:
+      213: 3602917149102775895
+    second: Ominous Forest Eye Sprite Sheet_7
+  - first:
+      213: 175995052708586949
+    second: Ominous Forest Eye Sprite Sheet_8
+  - first:
+      213: -5938223920208663834
+    second: Ominous Forest Eye Sprite Sheet_9
+  - first:
+      213: 4793885045805662517
+    second: Ominous Forest Eye Sprite Sheet_10
+  - first:
+      213: -8562438105876262586
+    second: Ominous Forest Eye Sprite Sheet_11
+  - first:
+      213: 5438869983557724564
+    second: Ominous Forest Eye Sprite Sheet_12
+  - first:
+      213: -2743387284107858350
+    second: Ominous Forest Eye Sprite Sheet_13
+  - first:
+      213: -9092132739164803231
+    second: Ominous Forest Eye Sprite Sheet_14
+  - first:
+      213: -2185165860354938675
+    second: Ominous Forest Eye Sprite Sheet_15
+  - first:
+      213: -1145065968869564355
+    second: Ominous Forest Eye Sprite Sheet_16
+  - first:
+      213: -1895453460919058643
+    second: Ominous Forest Eye Sprite Sheet_17
+  - first:
+      213: 6278274229176515889
+    second: Ominous Forest Eye Sprite Sheet_18
+  - first:
+      213: -3880066213379167633
+    second: Ominous Forest Eye Sprite Sheet_19
+  - first:
+      213: -8879917223980039789
+    second: Ominous Forest Eye Sprite Sheet_20
+  - first:
+      213: 8750598371214934311
+    second: Ominous Forest Eye Sprite Sheet_21
+  - first:
+      213: 5593594215371706243
+    second: Ominous Forest Eye Sprite Sheet_22
+  - first:
+      213: 6023233371152519714
+    second: Ominous Forest Eye Sprite Sheet_23
+  - first:
+      213: 3165431351736622206
+    second: Ominous Forest Eye Sprite Sheet_24
+  - first:
+      213: -3871706429453845960
+    second: Ominous Forest Eye Sprite Sheet_25
+  - first:
+      213: 6449505172649616876
+    second: Ominous Forest Eye Sprite Sheet_26
+  - first:
+      213: -6690923667438806773
+    second: Ominous Forest Eye Sprite Sheet_27
+  - first:
+      213: 2902477957427624089
+    second: Ominous Forest Eye Sprite Sheet_28
+  - first:
+      213: 3522264860501405128
+    second: Ominous Forest Eye Sprite Sheet_29
+  - first:
+      213: -4379891111508356870
+    second: Ominous Forest Eye Sprite Sheet_30
+  - first:
+      213: -5656246898111058645
+    second: Ominous Forest Eye Sprite Sheet_31
+  - first:
+      213: -6066074589488841125
+    second: Ominous Forest Eye Sprite Sheet_32
+  - first:
+      213: -2933536325670124906
+    second: Ominous Forest Eye Sprite Sheet_33
+  - first:
+      213: 4716394644587875835
+    second: Ominous Forest Eye Sprite Sheet_34
+  - first:
+      213: -2863379366469907204
+    second: Ominous Forest Eye Sprite Sheet_35
+  - first:
+      213: 6996916349599934254
+    second: Ominous Forest Eye Sprite Sheet_36
+  - first:
+      213: -4419637885332382951
+    second: Ominous Forest Eye Sprite Sheet_37
+  - first:
+      213: -404714427976265857
+    second: Ominous Forest Eye Sprite Sheet_38
+  - first:
+      213: -7235912170434428823
+    second: Ominous Forest Eye Sprite Sheet_39
+  - first:
+      213: 253595751695468258
+    second: Ominous Forest Eye Sprite Sheet_40
+  - first:
+      213: -3073036071994135032
+    second: Ominous Forest Eye Sprite Sheet_41
+  - first:
+      213: 4110776333573954834
+    second: Ominous Forest Eye Sprite Sheet_42
+  - first:
+      213: -5179661577134199544
+    second: Ominous Forest Eye Sprite Sheet_43
+  - first:
+      213: 9003688423995030709
+    second: Ominous Forest Eye Sprite Sheet_44
+  - first:
+      213: -8335134923268574439
+    second: Ominous Forest Eye Sprite Sheet_45
+  - first:
+      213: 3907975717727385285
+    second: Ominous Forest Eye Sprite Sheet_46
+  - first:
+      213: 7289796474559209469
+    second: Ominous Forest Eye Sprite Sheet_47
+  - first:
+      213: 7945752959212599143
+    second: Ominous Forest Eye Sprite Sheet_48
+  - first:
+      213: 2795188058946800703
+    second: Ominous Forest Eye Sprite Sheet_49
+  - first:
+      213: 8474883003599058073
+    second: Ominous Forest Eye Sprite Sheet_50
+  - first:
+      213: 6368097826300364378
+    second: Ominous Forest Eye Sprite Sheet_51
+  - first:
+      213: -1748099402550576093
+    second: Ominous Forest Eye Sprite Sheet_52
+  - first:
+      213: 9083950882994013833
+    second: Ominous Forest Eye Sprite Sheet_53
+  - first:
+      213: 2874032599940435912
+    second: Ominous Forest Eye Sprite Sheet_54
+  - first:
+      213: 5882831484133826997
+    second: Ominous Forest Eye Sprite Sheet_55
+  - first:
+      213: -5708363277379469961
+    second: Ominous Forest Eye Sprite Sheet_56
+  - first:
+      213: 6589876621937510240
+    second: Ominous Forest Eye Sprite Sheet_57
+  - first:
+      213: -5617943832923231584
+    second: Ominous Forest Eye Sprite Sheet_58
+  - first:
+      213: 8014651874440172872
+    second: Ominous Forest Eye Sprite Sheet_59
+  - first:
+      213: -7125238473627091089
+    second: Ominous Forest Eye Sprite Sheet_60
+  - first:
+      213: 7666390694922466251
+    second: Ominous Forest Eye Sprite Sheet_61
+  - first:
+      213: -8095228853040751903
+    second: Ominous Forest Eye Sprite Sheet_62
+  - first:
+      213: -4980948724958171660
+    second: Ominous Forest Eye Sprite Sheet_63
+  - first:
+      213: 3778797009820626858
+    second: Ominous Forest Eye Sprite Sheet_64
+  - first:
+      213: -8196927113280897451
+    second: Ominous Forest Eye Sprite Sheet_65
+  - first:
+      213: 5737221101680725757
+    second: Ominous Forest Eye Sprite Sheet_66
+  - first:
+      213: -8929191054860394749
+    second: Ominous Forest Eye Sprite Sheet_67
+  - first:
+      213: -1154278397324241443
+    second: Ominous Forest Eye Sprite Sheet_68
+  - first:
+      213: 4913758193919194755
+    second: Ominous Forest Eye Sprite Sheet_69
+  - first:
+      213: 2412394470492392191
+    second: Ominous Forest Eye Sprite Sheet_70
+  - first:
+      213: 388046200304661278
+    second: Ominous Forest Eye Sprite Sheet_71
+  - first:
+      213: 863989203995009785
+    second: Ominous Forest Eye Sprite Sheet_72
+  - first:
+      213: 6464007358991777868
+    second: Ominous Forest Eye Sprite Sheet_73
+  - first:
+      213: -6601035283790343905
+    second: Ominous Forest Eye Sprite Sheet_74
+  - first:
+      213: -7536427382116613642
+    second: Ominous Forest Eye Sprite Sheet_75
+  - first:
+      213: 6404592707809235496
+    second: Ominous Forest Eye Sprite Sheet_76
+  - first:
+      213: 1937633945399278412
+    second: Ominous Forest Eye Sprite Sheet_77
+  - first:
+      213: -3891339323648983104
+    second: Ominous Forest Eye Sprite Sheet_78
+  - first:
+      213: 6331292059896278781
+    second: Ominous Forest Eye Sprite Sheet_79
+  - first:
+      213: 1653661837512510462
+    second: Ominous Forest Eye Sprite Sheet_80
+  - first:
+      213: 4356921659905867627
+    second: Ominous Forest Eye Sprite Sheet_81
+  - first:
+      213: -4646665365474564864
+    second: Ominous Forest Eye Sprite Sheet_82
+  - first:
+      213: -8856793177393520281
+    second: Ominous Forest Eye Sprite Sheet_83
+  - first:
+      213: 6851742005357294010
+    second: Ominous Forest Eye Sprite Sheet_84
+  - first:
+      213: 6133710481410397490
+    second: Ominous Forest Eye Sprite Sheet_85
+  - first:
+      213: 5606768321186695645
+    second: Ominous Forest Eye Sprite Sheet_86
+  - first:
+      213: -362242962965680906
+    second: Ominous Forest Eye Sprite Sheet_87
+  - first:
+      213: 1364800231980494176
+    second: Ominous Forest Eye Sprite Sheet_88
+  - first:
+      213: 6559647135478323887
+    second: Ominous Forest Eye Sprite Sheet_89
+  - first:
+      213: 300756091570327021
+    second: Ominous Forest Eye Sprite Sheet_90
+  - first:
+      213: -1222864382509247835
+    second: Ominous Forest Eye Sprite Sheet_91
+  - first:
+      213: -4419599234482958030
+    second: Ominous Forest Eye Sprite Sheet_92
+  - first:
+      213: 8713968115419446547
+    second: Ominous Forest Eye Sprite Sheet_93
+  - first:
+      213: -462718087550863247
+    second: Ominous Forest Eye Sprite Sheet_94
+  - first:
+      213: -4578813707193391977
+    second: Ominous Forest Eye Sprite Sheet_95
+  - first:
+      213: -2860492571975223938
+    second: Ominous Forest Eye Sprite Sheet_96
+  - first:
+      213: 552290589058291740
+    second: Ominous Forest Eye Sprite Sheet_97
+  - first:
+      213: -3052178501007617952
+    second: Ominous Forest Eye Sprite Sheet_98
+  - first:
+      213: 2206054610496632614
+    second: Ominous Forest Eye Sprite Sheet_99
+  - first:
+      213: 3964837878380883868
+    second: Ominous Forest Eye Sprite Sheet_100
+  - first:
+      213: -5849884876292173674
+    second: Ominous Forest Eye Sprite Sheet_101
+  - first:
+      213: -8781137755391998895
+    second: Ominous Forest Eye Sprite Sheet_102
+  - first:
+      213: -1439411439078418199
+    second: Ominous Forest Eye Sprite Sheet_103
+  - first:
+      213: 7097970133611599202
+    second: Ominous Forest Eye Sprite Sheet_104
+  - first:
+      213: -6394889563982013880
+    second: Ominous Forest Eye Sprite Sheet_105
+  - first:
+      213: -2636939311646652033
+    second: Ominous Forest Eye Sprite Sheet_106
+  - first:
+      213: 3411055356596729557
+    second: Ominous Forest Eye Sprite Sheet_107
+  - first:
+      213: -1823901156809508660
+    second: Ominous Forest Eye Sprite Sheet_108
+  - first:
+      213: -6531900364774497715
+    second: Ominous Forest Eye Sprite Sheet_109
+  - first:
+      213: 4542853546713033300
+    second: Ominous Forest Eye Sprite Sheet_110
+  - first:
+      213: 8274278289218677320
+    second: Ominous Forest Eye Sprite Sheet_111
+  - first:
+      213: -3084194661793370266
+    second: Ominous Forest Eye Sprite Sheet_112
+  - first:
+      213: -9033407639165040880
+    second: Ominous Forest Eye Sprite Sheet_113
+  - first:
+      213: 5123334631344095905
+    second: Ominous Forest Eye Sprite Sheet_114
+  - first:
+      213: -2614228645221988554
+    second: Ominous Forest Eye Sprite Sheet_115
+  - first:
+      213: 8082870238798979430
+    second: Ominous Forest Eye Sprite Sheet_116
+  - first:
+      213: -7187480104225197925
+    second: Ominous Forest Eye Sprite Sheet_117
+  - first:
+      213: 8367711701597819848
+    second: Ominous Forest Eye Sprite Sheet_118
+  - first:
+      213: -4091130303416513721
+    second: Ominous Forest Eye Sprite Sheet_119
+  - first:
+      213: 1513113526434089007
+    second: Ominous Forest Eye Sprite Sheet_120
+  - first:
+      213: -4192285387916256854
+    second: Ominous Forest Eye Sprite Sheet_121
+  - first:
+      213: 7623329544435857298
+    second: Ominous Forest Eye Sprite Sheet_122
+  - first:
+      213: -1550641716874141685
+    second: Ominous Forest Eye Sprite Sheet_123
+  - first:
+      213: 5521372100211832802
+    second: Ominous Forest Eye Sprite Sheet_124
+  - first:
+      213: -1529087292005157186
+    second: Ominous Forest Eye Sprite Sheet_125
+  - first:
+      213: 4038390991501227280
+    second: Ominous Forest Eye Sprite Sheet_126
+  - first:
+      213: 3806828680172487962
+    second: Ominous Forest Eye Sprite Sheet_127
+  - first:
+      213: -919247948637265778
+    second: Ominous Forest Eye Sprite Sheet_128
+  - first:
+      213: 101459321987782251
+    second: Ominous Forest Eye Sprite Sheet_129
+  - first:
+      213: 7771379017619668702
+    second: Ominous Forest Eye Sprite Sheet_130
+  - first:
+      213: -8582818802128265687
+    second: Ominous Forest Eye Sprite Sheet_131
+  - first:
+      213: -6959579554678509318
+    second: Ominous Forest Eye Sprite Sheet_132
+  - first:
+      213: -8743224522170690968
+    second: Ominous Forest Eye Sprite Sheet_133
+  - first:
+      213: -3768424330198129663
+    second: Ominous Forest Eye Sprite Sheet_134
+  - first:
+      213: -2801719838292538029
+    second: Ominous Forest Eye Sprite Sheet_135
+  - first:
+      213: -2682303820297909583
+    second: Ominous Forest Eye Sprite Sheet_136
+  - first:
+      213: 4391966766053998028
+    second: Ominous Forest Eye Sprite Sheet_137
+  - first:
+      213: -3117931733575769735
+    second: Ominous Forest Eye Sprite Sheet_138
+  - first:
+      213: -2326654610126747499
+    second: Ominous Forest Eye Sprite Sheet_139
+  - first:
+      213: -3149739918291741317
+    second: Ominous Forest Eye Sprite Sheet_140
+  - first:
+      213: -1643026981716774019
+    second: Ominous Forest Eye Sprite Sheet_141
+  - first:
+      213: -7222753587268361712
+    second: Ominous Forest Eye Sprite Sheet_142
+  - first:
+      213: 1651478252220647732
+    second: Ominous Forest Eye Sprite Sheet_143
+  - first:
+      213: -2198095827821462546
+    second: Ominous Forest Eye Sprite Sheet_144
+  - first:
+      213: 3218573501659282193
+    second: Ominous Forest Eye Sprite Sheet_145
+  - first:
+      213: -8569330752232518223
+    second: Ominous Forest Eye Sprite Sheet_146
+  - first:
+      213: 1366526115866798275
+    second: Ominous Forest Eye Sprite Sheet_147
+  - first:
+      213: -2267359187674788868
+    second: Ominous Forest Eye Sprite Sheet_148
+  - first:
+      213: -2631916573517431937
+    second: Ominous Forest Eye Sprite Sheet_149
+  - first:
+      213: -3778759920069522400
+    second: Ominous Forest Eye Sprite Sheet_150
+  - first:
+      213: 7479444139776395202
+    second: Ominous Forest Eye Sprite Sheet_151
+  - first:
+      213: -6514004871117945227
+    second: Ominous Forest Eye Sprite Sheet_152
+  - first:
+      213: 8749972463161112821
+    second: Ominous Forest Eye Sprite Sheet_153
+  - first:
+      213: 6902588898969996595
+    second: Ominous Forest Eye Sprite Sheet_154
+  - first:
+      213: 754436828289886807
+    second: Ominous Forest Eye Sprite Sheet_155
+  - first:
+      213: 704623617292763654
+    second: Ominous Forest Eye Sprite Sheet_156
+  - first:
+      213: -7401284890266649920
+    second: Ominous Forest Eye Sprite Sheet_157
+  - first:
+      213: 8600837947988694476
+    second: Ominous Forest Eye Sprite Sheet_158
+  - first:
+      213: -247226779448052465
+    second: Ominous Forest Eye Sprite Sheet_159
+  - first:
+      213: -9140734687713631738
+    second: Ominous Forest Eye Sprite Sheet_160
+  - first:
+      213: 988205054287003852
+    second: Ominous Forest Eye Sprite Sheet_161
+  - first:
+      213: -6342441485001834117
+    second: Ominous Forest Eye Sprite Sheet_162
+  - first:
+      213: -2178487306489914652
+    second: Ominous Forest Eye Sprite Sheet_163
+  - first:
+      213: 8120355440755058678
+    second: Ominous Forest Eye Sprite Sheet_164
+  - first:
+      213: 6284500876789951526
+    second: Ominous Forest Eye Sprite Sheet_165
+  - first:
+      213: 8319568303708474602
+    second: Ominous Forest Eye Sprite Sheet_166
+  - first:
+      213: 6278998514207858605
+    second: Ominous Forest Eye Sprite Sheet_167
+  - first:
+      213: -7708941091677174575
+    second: Ominous Forest Eye Sprite Sheet_168
+  - first:
+      213: -2562985241986515518
+    second: Ominous Forest Eye Sprite Sheet_169
+  - first:
+      213: 513283139469423754
+    second: Ominous Forest Eye Sprite Sheet_170
+  - first:
+      213: -8582541266128403680
+    second: Ominous Forest Eye Sprite Sheet_171
+  - first:
+      213: -4083861524662272342
+    second: Ominous Forest Eye Sprite Sheet_172
+  - first:
+      213: -30357833826367579
+    second: Ominous Forest Eye Sprite Sheet_173
+  - first:
+      213: -766152723747442787
+    second: Ominous Forest Eye Sprite Sheet_174
+  - first:
+      213: -3426691334925046105
+    second: Ominous Forest Eye Sprite Sheet_175
+  - first:
+      213: -2174845215601528186
+    second: Ominous Forest Eye Sprite Sheet_176
+  - first:
+      213: 3148594657387469682
+    second: Ominous Forest Eye Sprite Sheet_177
+  - first:
+      213: -2677262267247479806
+    second: Ominous Forest Eye Sprite Sheet_178
+  - first:
+      213: -8204058620653180605
+    second: Ominous Forest Eye Sprite Sheet_179
+  - first:
+      213: 3257937444006432505
+    second: Ominous Forest Eye Sprite Sheet_180
+  - first:
+      213: -4630806525938599433
+    second: Ominous Forest Eye Sprite Sheet_181
+  - first:
+      213: -1028158365624879340
+    second: Ominous Forest Eye Sprite Sheet_182
+  - first:
+      213: -2316009775345884787
+    second: Ominous Forest Eye Sprite Sheet_183
+  - first:
+      213: 2197288547173619760
+    second: Ominous Forest Eye Sprite Sheet_184
+  - first:
+      213: 8105056244670612195
+    second: Ominous Forest Eye Sprite Sheet_185
+  - first:
+      213: 2555990469149063941
+    second: Ominous Forest Eye Sprite Sheet_186
+  - first:
+      213: -7153505525488204478
+    second: Ominous Forest Eye Sprite Sheet_187
+  - first:
+      213: 8924870345998965498
+    second: Ominous Forest Eye Sprite Sheet_188
+  - first:
+      213: -6857152221459120744
+    second: Ominous Forest Eye Sprite Sheet_189
+  - first:
+      213: -1858855728310923328
+    second: Ominous Forest Eye Sprite Sheet_190
+  - first:
+      213: -3633798016464522147
+    second: Ominous Forest Eye Sprite Sheet_191
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ominous Forest Eye Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 500
+        width: 414
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7057c9f56863439b0800000000000000
+      internalID: -5101392527146322681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ominous Forest Eye Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 499
+        width: 414
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c1712eac79515a458fb2a35f5271575
+      internalID: 5899466245039883216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ominous Forest Eye Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 500
+        width: 414
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf296648bf87e294584f4522938afd8a
+      internalID: -5285874175701659145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ominous Forest Eye Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 502
+        width: 414
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8ee9f5b97546b34e8fea9a2e4ed6fd9
+      internalID: 7400005924419308909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ominous Forest Eye Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 153
+        width: 414
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 435236ca82f095f4687b343e2f75c7af
+      internalID: -7660036610456906314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ominous Forest Eye Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 152
+        width: 414
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45eaeca3f4282f444981e1735d92d039
+      internalID: 3621974176094905125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ominous Forest Eye Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 153
+        width: 414
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e4f6b4ecee44d74384d0b29d2a20670
+      internalID: -2065133848767499121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ominous Forest Eye Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 150
+        width: 414
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3b0d1ae6837d4049a26a9ad6f930de0
+      internalID: 3602917149102775895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 89191ff1f4bc04640b81c27cf87646b8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1672.0,"y":941.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Ominous Forest Eye Sprite Sheet_0: -5101392527146322681
+      Ominous Forest Eye Sprite Sheet_1: 5899466245039883216
+      Ominous Forest Eye Sprite Sheet_2: -5285874175701659145
+      Ominous Forest Eye Sprite Sheet_3: 7400005924419308909
+      Ominous Forest Eye Sprite Sheet_4: -7660036610456906314
+      Ominous Forest Eye Sprite Sheet_5: 3621974176094905125
+      Ominous Forest Eye Sprite Sheet_6: -2065133848767499121
+      Ominous Forest Eye Sprite Sheet_7: 3602917149102775895
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

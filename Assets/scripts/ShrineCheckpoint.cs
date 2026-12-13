@@ -42,6 +42,7 @@ public class ShrineCheckpoint : MonoBehaviour
         savedScene = null;
 
         Pyrka.ResetProgress();
+        AncientEye.ResetProgress();
     }
 
     private void Awake()
