@@ -1,4 +1,3 @@
-
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
@@ -17,7 +16,9 @@ public class DialogueManager : MonoBehaviour
         Annoyed,
         Sad,
         Hurt,
-        Determined
+        Determined,
+        FatherNeutral,
+        FatherHappy
     }
 
     [System.Serializable]
@@ -42,6 +43,10 @@ public class DialogueManager : MonoBehaviour
     public Sprite fernSad;
     public Sprite fernHurt;
     public Sprite fernDetermined;
+
+    [Header("Father Expressions")]
+    public Sprite fatherNeutral;
+    public Sprite fatherHappy;
 
     [Header("Dialogue Settings")]
     public float typingSpeed = 0.035f;
@@ -226,6 +231,12 @@ public class DialogueManager : MonoBehaviour
 
             case Emotion.Determined:
                 return fernDetermined;
+
+            case Emotion.FatherNeutral:
+                return fatherNeutral;
+
+            case Emotion.FatherHappy:
+                return fatherHappy;
 
             default:
                 return fernNeutral;
