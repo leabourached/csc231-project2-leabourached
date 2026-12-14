@@ -17,6 +17,13 @@ public class DialogueBlur : MonoBehaviour
     private void OnEnable()
     {
         backgroundBlur.enabled = false;
+
+#if UNITY_WEBGL && !UNITY_EDITOR
+        backgroundBlur.uvRect = new Rect(0f, 0f, 1f, 1f);
+#else
+        backgroundBlur.uvRect = new Rect(0f, 1f, 1f, -1f);
+#endif
+
         captureRoutine = StartCoroutine(CaptureBackground());
     }
 

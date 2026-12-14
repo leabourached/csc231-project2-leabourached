@@ -226,8 +226,14 @@ public class GameUI : MonoBehaviour
 
     public void QuitGame()
     {
+        PlayerPrefs.Save();
+
+#if UNITY_WEBGL || UNITY_EDITOR
+        MainMenu();
+#else
         Debug.Log("Game closed.");
         Application.Quit();
+#endif
     }
 
     private void LateUpdate()

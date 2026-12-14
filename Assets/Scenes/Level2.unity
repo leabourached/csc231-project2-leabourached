@@ -1883,6 +1883,12 @@ MonoBehaviour:
   backgroundAudio: {fileID: 177405698}
   startTime: 0
   endTime: 0
+  level2Music: {fileID: 0}
+  level2StartTime: 0
+  level2EndTime: 0
+  level3Music: {fileID: 0}
+  level3StartTime: 0
+  level3EndTime: 0
   footsteps:
     clip: {fileID: 0}
     startTime: 0
@@ -26419,7 +26425,7 @@ MonoBehaviour:
   interactionPrompt: {fileID: 1608056782}
   interactOnlyOnce: 0
   dialogueLines:
-  - sentence: Wait... is that "the Guardian of Grades"?!
+  - sentence: Wait... is that "the Guardian of Grades Mr. F"?!
     emotion: 2
   - sentence: I wonder if leaving an offering here would bring me good fortune...
     emotion: 1
