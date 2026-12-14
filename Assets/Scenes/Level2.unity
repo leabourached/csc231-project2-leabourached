@@ -6253,81 +6253,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!1 &607866080
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 607866081}
-  - component: {fileID: 607866083}
-  - component: {fileID: 607866082}
-  m_Layer: 0
-  m_Name: AllShrinesRestoredMessage
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!224 &607866081
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 607866080}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1872987637}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 1}
-  m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: -0.0004673, y: -163.61}
-  m_SizeDelta: {x: 612.61, y: 319.219}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &607866082
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 607866080}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: d8421ca6b50e621449398022db2c28b3, type: 3}
-  m_Type: 0
-  m_PreserveAspect: 1
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &607866083
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 607866080}
-  m_CullTransparentMesh: 1
 --- !u!1 &609435061
 GameObject:
   m_ObjectHideFlags: 0
@@ -6808,6 +6733,20 @@ MonoBehaviour:
   verticalSmoothTime: 0.25
   lookAheadSmoothTime: 0.3
   levelBounds: {fileID: 422724797}
+  chaseBounds: {fileID: 0}
+  chaseStartArea: {fileID: 0}
+  chaseSpeed: 3.5
+  chaseCameraSize: 7
+  respawnGracePeriod: 2
+  enableChaseShake: 1
+  shakeIntensity: 0.12
+  shakeFrequency: 18
+  shakeFadeSpeed: 5
+  bossBounds: {fileID: 0}
+  bossEntryArea: {fileID: 0}
+  bossVerticalOffset: 1
+  bossCameraSize: 6
+  zoomSmoothTime: 0.8
 --- !u!1 &646924449
 GameObject:
   m_ObjectHideFlags: 0
@@ -7289,6 +7228,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e26032814e32e0442ac539788a15403d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelEnd
+  currentLevelNumber: 2
   levelCompletePanel: {fileID: 1211949382}
   requirementMessage: {fileID: 0}
   endingDialogue:
@@ -11097,6 +11037,8 @@ MonoBehaviour:
   fernSad: {fileID: 21300000, guid: 95424ad68f3666a488b36c4dfdf5d564, type: 3}
   fernHurt: {fileID: 21300000, guid: 106af2e14e080b44582765f36f4491c9, type: 3}
   fernDetermined: {fileID: 21300000, guid: 7e12276e1bc2d2442a7bb740336fd6ce, type: 3}
+  fatherNeutral: {fileID: 0}
+  fatherHappy: {fileID: 0}
   typingSpeed: 0.035
   scriptsToPause:
   - {fileID: 1662503847}
@@ -26942,6 +26884,7 @@ MonoBehaviour:
   staffHitPoint: {fileID: 1786114059}
   attackRadius: 3.2
   attackDamage: 1
+  projectileAttackRadius: 1.6
 --- !u!95 &1662503848
 Animator:
   serializedVersion: 7
@@ -29550,7 +29493,6 @@ RectTransform:
   - {fileID: 1878110007}
   - {fileID: 843785946}
   - {fileID: 772896195}
-  - {fileID: 607866081}
   - {fileID: 1211949383}
   - {fileID: 426102870}
   - {fileID: 1989372248}
@@ -29590,7 +29532,7 @@ MonoBehaviour:
   - {fileID: 882147006241172494, guid: c43ed94ef7df3b34a9a577fdcec6be49, type: 3}
   shrineRequiredMessage: {fileID: 843785947}
   shrineUnlockedMessage: {fileID: 772896196}
-  allShrinesRestoredMessage: {fileID: 607866082}
+  allShrinesRestoredMessage: {fileID: 0}
   levelCompletePanel: {fileID: 1211949382}
   currentLevelNumber: 2
   nextLevelSceneName: Level3

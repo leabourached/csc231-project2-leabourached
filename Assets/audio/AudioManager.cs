@@ -1,6 +1,7 @@
-
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using System.Collections;
+using System.Collections.Generic;
 
 [RequireComponent(typeof(AudioSource))]
 public class AudioManager : MonoBehaviour
@@ -10,9 +11,23 @@ public class AudioManager : MonoBehaviour
     [Header("Background Audio")]
     [SerializeField] private AudioSource backgroundAudio;
 
-    [Header("Audio Trimming")]
+    [Header("Original Music Trimming")]
     [SerializeField] private float startTime = 0f;
     [SerializeField] private float endTime = 0f;
+
+    [Header("Level 2 Music")]
+    public AudioClip level2Music;
+    public float level2StartTime = 0f;
+    public float level2EndTime = 0f;
+
+    [Header("Level 3 Music")]
+    public AudioClip level3Music;
+    public float level3StartTime = 0f;
+    public float level3EndTime = 0f;
+
+    private AudioClip originalMusic;
+    private float currentStartTime;
+    private float currentEndTime;
 
     [System.Serializable]
     public class SoundEffect
@@ -57,6 +72,14 @@ public class AudioManager : MonoBehaviour
     public bool SFXMuted { get; private set; }
     public bool AmbienceMuted { get; private set; }
 
+    public float MusicVolume { get; private set; } = 1f;
+    public float SFXVolume { get; private set; } = 1f;
+
+    private float originalMusicVolume;
+
+    private Dictionary<AudioSource, float> activeSounds =
+        new Dictionary<AudioSource, float>();
+
     private void Awake()
     {
         if (Instance != null && Instance != this)
@@ -74,17 +97,100 @@ public class AudioManager : MonoBehaviour
         backgroundAudio.playOnAwake = false;
         backgroundAudio.loop = false;
 
+        originalMusic = backgroundAudio.clip;
+        originalMusicVolume = backgroundAudio.volume;
+
+        currentStartTime = startTime;
+        currentEndTime = endTime;
+
         AmbienceMuted =
             PlayerPrefs.GetInt("AmbienceMuted", 0) == 1;
 
         SFXMuted =
             PlayerPrefs.GetInt("SFXMuted", 0) == 1;
 
+        MusicVolume = Mathf.Clamp01(
+            PlayerPrefs.GetFloat("MusicVolume", 1f)
+        );
+
+        SFXVolume = Mathf.Clamp01(
+            PlayerPrefs.GetFloat("SFXVolume", 1f)
+        );
+
         backgroundAudio.mute = AmbienceMuted;
+
+        backgroundAudio.volume =
+            originalMusicVolume * MusicVolume;
+
+        SceneManager.sceneLoaded += OnSceneLoaded;
     }
 
     private void Start()
     {
+        SelectMusic(SceneManager.GetActiveScene().name);
+    }
+
+    // SCENE MUSIC
+
+    private void OnSceneLoaded(
+        Scene scene,
+        LoadSceneMode mode)
+    {
+        SelectMusic(scene.name);
+    }
+
+    private void SelectMusic(string sceneName)
+    {
+        AudioClip selectedMusic = originalMusic;
+
+        float selectedStart = startTime;
+        float selectedEnd = endTime;
+
+        switch (sceneName)
+        {
+            case "Level2":
+
+                if (level2Music != null)
+                {
+                    selectedMusic = level2Music;
+                    selectedStart = level2StartTime;
+                    selectedEnd = level2EndTime;
+                }
+
+                break;
+
+            case "Level3":
+
+                if (level3Music != null)
+                {
+                    selectedMusic = level3Music;
+                    selectedStart = level3StartTime;
+                    selectedEnd = level3EndTime;
+                }
+
+                break;
+        }
+
+        bool sameMusic =
+            backgroundAudio.clip == selectedMusic &&
+            Mathf.Approximately(
+                currentStartTime, selectedStart
+            ) &&
+            Mathf.Approximately(
+                currentEndTime, selectedEnd
+            );
+
+        currentStartTime = selectedStart;
+        currentEndTime = selectedEnd;
+
+        // Keep playing when respawning in the same level.
+
+        if (sameMusic && backgroundAudio.isPlaying)
+            return;
+
+        backgroundAudio.Stop();
+        backgroundAudio.clip = selectedMusic;
+
         PlayBackground();
     }
 
@@ -93,8 +199,11 @@ public class AudioManager : MonoBehaviour
         if (backgroundAudio.clip == null)
             return;
 
-        float stopTime = endTime > startTime
-            ? Mathf.Min(endTime, backgroundAudio.clip.length)
+        float stopTime = currentEndTime > currentStartTime
+            ? Mathf.Min(
+                currentEndTime,
+                backgroundAudio.clip.length
+            )
             : backgroundAudio.clip.length;
 
         if (!backgroundAudio.isPlaying ||
@@ -110,8 +219,12 @@ public class AudioManager : MonoBehaviour
             return;
 
         backgroundAudio.time = Mathf.Clamp(
-            startTime, 0f,
-            Mathf.Max(0f, backgroundAudio.clip.length - 0.01f)
+            currentStartTime,
+            0f,
+            Mathf.Max(
+                0f,
+                backgroundAudio.clip.length - 0.01f
+            )
         );
 
         backgroundAudio.Play();
@@ -207,15 +320,18 @@ public class AudioManager : MonoBehaviour
         AudioSource source = obj.AddComponent<AudioSource>();
 
         source.clip = sound.clip;
-        source.volume = sound.volume;
+        source.volume = sound.volume * SFXVolume;
         source.pitch = Mathf.Clamp(sound.pitch, 0.1f, 3f);
         source.spatialBlend = 0f;
         source.loop = false;
         source.playOnAwake = false;
         source.mute = SFXMuted;
 
+        activeSounds[source] = sound.volume;
+
         float start = Mathf.Clamp(
-            sound.startTime, 0f,
+            sound.startTime,
+            0f,
             Mathf.Max(0f, sound.clip.length - 0.01f)
         );
 
@@ -230,11 +346,15 @@ public class AudioManager : MonoBehaviour
 
         yield return new WaitForSecondsRealtime(duration);
 
-        source.Stop();
+        activeSounds.Remove(source);
+
+        if (source != null)
+            source.Stop();
+
         Destroy(obj);
     }
 
-    // AUDIO SETTINGS
+    // MUTE SETTINGS
 
     public void ToggleAmbience()
     {
@@ -270,13 +390,42 @@ public class AudioManager : MonoBehaviour
         PlayerPrefs.Save();
     }
 
+    // VOLUME SETTINGS
+
+    public void SetMusicVolume(float volume)
+    {
+        MusicVolume = Mathf.Clamp01(volume);
+
+        backgroundAudio.volume =
+            originalMusicVolume * MusicVolume;
+
+        PlayerPrefs.SetFloat("MusicVolume", MusicVolume);
+        PlayerPrefs.Save();
+    }
+
+    public void SetSFXVolume(float volume)
+    {
+        SFXVolume = Mathf.Clamp01(volume);
+
+        foreach (var sound in activeSounds)
+        {
+            if (sound.Key != null)
+                sound.Key.volume = sound.Value * SFXVolume;
+        }
+
+        PlayerPrefs.SetFloat("SFXVolume", SFXVolume);
+        PlayerPrefs.Save();
+    }
+
     public void SetAmbienceVolume(float volume)
     {
-        backgroundAudio.volume = Mathf.Clamp01(volume);
+        SetMusicVolume(volume);
     }
 
     private void OnDestroy()
     {
+        SceneManager.sceneLoaded -= OnSceneLoaded;
+
         if (Instance == this)
             Instance = null;
     }

@@ -4,6 +4,9 @@ using TMPro;
 
 public class LevelEnd : MonoBehaviour
 {
+    [Header("Level Progress")]
+    public int currentLevelNumber = 1;
+
     [Header("Victory UI")]
     [SerializeField] private GameObject levelCompletePanel;
     [SerializeField] private TMP_Text requirementMessage;
@@ -119,6 +122,8 @@ public class LevelEnd : MonoBehaviour
         if (body != null)
             body.linearVelocity = Vector2.zero;
 
+        SaveLevelProgress();
+
         AudioManager.Instance?.PlayVictory();
 
         if (levelCompletePanel != null)
@@ -127,6 +132,29 @@ public class LevelEnd : MonoBehaviour
         Debug.Log("LEVEL COMPLETE!");
 
         Time.timeScale = 0f;
+    }
+
+    private void SaveLevelProgress()
+    {
+        int level = Mathf.Clamp(currentLevelNumber, 1, 3);
+
+        PlayerPrefs.SetInt(
+            "LevelCompleted_" + level, 1
+        );
+
+        int highestUnlocked =
+            PlayerPrefs.GetInt("HighestUnlockedLevel", 1);
+
+        int nextLevel = Mathf.Min(level + 1, 3);
+
+        PlayerPrefs.SetInt(
+            "HighestUnlockedLevel",
+            Mathf.Max(highestUnlocked, nextLevel)
+        );
+
+        PlayerPrefs.Save();
+
+        Debug.Log("Level " + level + " progress saved!");
     }
 
     private void OnTriggerExit2D(Collider2D other)
