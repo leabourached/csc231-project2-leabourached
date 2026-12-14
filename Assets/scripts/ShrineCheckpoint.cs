@@ -28,6 +28,11 @@ public class ShrineCheckpoint : MonoBehaviour
     public static int UnlockedCount =>
         unlockedShrines.Count;
 
+    public Vector3 ReturnPosition =>
+        respawnPoint != null
+        ? respawnPoint.position
+        : transform.position;
+
     [RuntimeInitializeOnLoadMethod(
         RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetOnPlay()
@@ -43,6 +48,7 @@ public class ShrineCheckpoint : MonoBehaviour
 
         Pyrka.ResetProgress();
         AncientEye.ResetProgress();
+        CameraFollow.ResetProgress();
     }
 
     private void Awake()
@@ -203,7 +209,6 @@ public class ShrineCheckpoint : MonoBehaviour
             return;
         }
 
-        // Skip the cinematic introduction on death.
         LevelIntro.SkipIntroOnRespawn();
 
         SceneManager.LoadScene(scene.buildIndex);
