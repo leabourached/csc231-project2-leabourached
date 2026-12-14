@@ -23,6 +23,9 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float attackRadius = 0.8f;
     [SerializeField] private int attackDamage = 1;
 
+    [Header("Projectile Defense")]
+    [SerializeField] private float projectileAttackRadius = 1.6f;
+
     private Rigidbody2D body;
     private Animator anim;
     private LanternController lantern;
@@ -48,7 +51,9 @@ public class PlayerController : MonoBehaviour
     private float originalScaleX;
     private float normalGravityScale;
     private float ignoreElevatorUntil = -1f;
-    private readonly ContactPoint2D[] groundContacts = new ContactPoint2D[16];
+
+    private readonly ContactPoint2D[] groundContacts =
+        new ContactPoint2D[16];
 
     void Awake()
     {
@@ -117,8 +122,8 @@ public class PlayerController : MonoBehaviour
     {
         grounded = IsGrounded();
 
-        // Play landing audio only when returning to the ground.
-        if (groundAudioInitialized && grounded && !wasGroundedForAudio)
+        if (groundAudioInitialized &&
+            grounded && !wasGroundedForAudio)
         {
             if (AudioManager.Instance != null)
                 AudioManager.Instance.PlayLanding();
@@ -145,7 +150,8 @@ public class PlayerController : MonoBehaviour
             pullVelocity = lantern.GetPullVelocity();
         }
 
-        // Allow movement during airborne attacks.
+        speedMultiplier *= GroundCorruption.SpeedMultiplier;
+
         if (!isAttacking || !grounded)
         {
             float horizontalSpeed =
@@ -171,7 +177,6 @@ public class PlayerController : MonoBehaviour
             PerformJump();
         }
 
-        // Faster falling without reducing jump height.
         if (!grounded && body.linearVelocity.y < 0f)
         {
             body.gravityScale =
@@ -191,6 +196,17 @@ public class PlayerController : MonoBehaviour
 
         anim.SetBool("IsGrounded", grounded);
         wasGroundedForAudio = grounded;
+
+        // Destroy incoming projectiles during the
+        // active portion of the lantern swing.
+
+        if (isAttacking &&
+            isStaffAttack &&
+            staffHitUsed &&
+            !attackEndRequested)
+        {
+            DestroyNearbyProjectiles();
+        }
     }
 
     private void PerformJump()
@@ -252,7 +268,6 @@ public class PlayerController : MonoBehaviour
         anim.ResetTrigger("Attack1");
         anim.ResetTrigger("Attack2");
 
-        // Immediately interrupt the current animation.
         anim.Play(attackStateHash, 0, 0f);
     }
 
@@ -266,7 +281,6 @@ public class PlayerController : MonoBehaviour
 
         if (state.fullPathHash == attackStateHash)
         {
-            // Backup if EndAttack is missing.
             if (attackEndRequested ||
                 state.normalizedTime >= 1f)
             {
@@ -275,7 +289,6 @@ public class PlayerController : MonoBehaviour
         }
         else if (Time.frameCount > attackStartFrame + 1)
         {
-            // Prevent freezing if an attack is interrupted.
             CancelAttack();
         }
     }
@@ -293,6 +306,9 @@ public class PlayerController : MonoBehaviour
 
         staffHitUsed = true;
 
+        // Destroy projectiles at the moment of impact.
+        DestroyNearbyProjectiles();
+
         Collider2D[] hits = Physics2D.OverlapCircleAll(
             staffHitPoint.position,
             attackRadius
@@ -301,8 +317,17 @@ public class PlayerController : MonoBehaviour
         HashSet<ShadowChaser> damagedEnemies =
             new HashSet<ShadowChaser>();
 
+        HashSet<ForestHeart> damagedHearts =
+            new HashSet<ForestHeart>();
+
         foreach (Collider2D hit in hits)
         {
+            ForestHeart heart =
+                hit.GetComponentInParent<ForestHeart>();
+
+            if (heart != null && damagedHearts.Add(heart))
+                heart.TakeDamage(attackDamage);
+
             ShadowChaser enemy =
                 hit.GetComponentInParent<ShadowChaser>();
 
@@ -311,6 +336,40 @@ public class PlayerController : MonoBehaviour
                 enemy.TakeDamage(attackDamage);
 
                 Debug.Log("Fern hit a shadow monster!");
+            }
+        }
+    }
+
+    private void DestroyNearbyProjectiles()
+    {
+        if (staffHitPoint == null)
+            return;
+
+        ContactFilter2D filter = new ContactFilter2D();
+        filter.NoFilter();
+        filter.useTriggers = true;
+
+        List<Collider2D> projectileHits =
+            new List<Collider2D>();
+
+        Physics2D.OverlapCircle(
+            staffHitPoint.position,
+            projectileAttackRadius,
+            filter,
+            projectileHits
+        );
+
+        foreach (Collider2D hit in projectileHits)
+        {
+            if (hit == null)
+                continue;
+
+            BossProjectile projectile =
+                hit.GetComponentInParent<BossProjectile>();
+
+            if (projectile != null)
+            {
+                projectile.DestroyByAttack();
             }
         }
     }
@@ -332,7 +391,6 @@ public class PlayerController : MonoBehaviour
         anim.SetBool("IsGrounded", grounded);
         anim.SetFloat("Speed", Mathf.Abs(moveInput));
 
-        // Return to the correct animation.
         if (!grounded)
         {
             anim.Play("Base Layer.fern_jump", 0, 0f);
@@ -365,52 +423,68 @@ public class PlayerController : MonoBehaviour
         if (groundCheck == null)
             return false;
 
-        // Actual supporting contacts remain valid while a lift rises.
         if (Time.time >= ignoreElevatorUntil)
         {
             int count = body.GetContacts(groundContacts);
+
             for (int i = 0; i < count; i++)
             {
                 ContactPoint2D contact = groundContacts[i];
+
                 Collider2D surface = contact.collider;
                 Vector2 normal = contact.normal;
-                if (surface != null && surface.attachedRigidbody == body)
+
+                if (surface != null &&
+                    surface.attachedRigidbody == body)
                 {
                     surface = contact.otherCollider;
                     normal = -normal;
                 }
-                if (surface != null && !surface.isTrigger &&
-                    surface.CompareTag("Ground") && normal.y > 0.5f &&
+
+                if (surface != null &&
+                    !surface.isTrigger &&
+                    surface.CompareTag("Ground") &&
+                    normal.y > 0.5f &&
                     surface.GetComponentInParent<MagicalElevator>() != null)
+                {
                     return true;
+                }
             }
         }
 
         Collider2D[] hits = Physics2D.OverlapCircleAll(
-            groundCheck.position, groundCheckRadius);
+            groundCheck.position,
+            groundCheckRadius
+        );
 
         foreach (Collider2D hit in hits)
         {
-            if (hit.isTrigger || hit.attachedRigidbody == body ||
+            if (hit.isTrigger ||
+                hit.attachedRigidbody == body ||
                 !hit.CompareTag("Ground"))
-                continue;
-
-            if (hit.GetComponentInParent<MagicalElevator>() != null)
             {
-                // Feet must be near the top, not underneath the one-way lift.
-                float top = hit.bounds.max.y;
-                float feet = groundCheck.position.y;
-                if (Time.time >= ignoreElevatorUntil &&
-                    feet >= top - groundCheckRadius &&
-                    feet <= top + groundCheckRadius)
-                    return true;
                 continue;
             }
 
-            // Preserve the original stationary-platform behaviour.
+            if (hit.GetComponentInParent<MagicalElevator>() != null)
+            {
+                float top = hit.bounds.max.y;
+                float feet = groundCheck.position.y;
+
+                if (Time.time >= ignoreElevatorUntil &&
+                    feet >= top - groundCheckRadius &&
+                    feet <= top + groundCheckRadius)
+                {
+                    return true;
+                }
+
+                continue;
+            }
+
             if (body.linearVelocity.y <= 0.05f)
                 return true;
         }
+
         return false;
     }
 
@@ -441,6 +515,13 @@ public class PlayerController : MonoBehaviour
             Gizmos.DrawWireSphere(
                 staffHitPoint.position,
                 attackRadius
+            );
+
+            Gizmos.color = Color.yellow;
+
+            Gizmos.DrawWireSphere(
+                staffHitPoint.position,
+                projectileAttackRadius
             );
         }
     }

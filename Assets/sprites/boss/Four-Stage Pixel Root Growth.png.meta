@@ -1,0 +1,307 @@
+fileFormatVersion: 2
+guid: 49de19856dec66b46b53b0f46aefe47a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6865626485634675578
+    second: Four-Stage Pixel Root Growth_0
+  - first:
+      213: -6714657923030808434
+    second: Four-Stage Pixel Root Growth_1
+  - first:
+      213: 22700487713887921
+    second: Four-Stage Pixel Root Growth_2
+  - first:
+      213: 5287706860151508651
+    second: Four-Stage Pixel Root Growth_3
+  - first:
+      213: 9123664027010074874
+    second: Four-Stage Pixel Root Growth_4
+  - first:
+      213: -7169781093488005661
+    second: Four-Stage Pixel Root Growth_5
+  - first:
+      213: -643671931404631285
+    second: Four-Stage Pixel Root Growth_6
+  - first:
+      213: 6539697498709950117
+    second: Four-Stage Pixel Root Growth_7
+  - first:
+      213: -7774573870366824549
+    second: Four-Stage Pixel Root Growth_8
+  - first:
+      213: -7649097708245685890
+    second: Four-Stage Pixel Root Growth_9
+  - first:
+      213: 8342793395743684612
+    second: Four-Stage Pixel Root Growth_10
+  - first:
+      213: -625444405589141947
+    second: Four-Stage Pixel Root Growth_11
+  - first:
+      213: 1926898806330660873
+    second: Four-Stage Pixel Root Growth_12
+  - first:
+      213: -5177229691569871365
+    second: Four-Stage Pixel Root Growth_13
+  - first:
+      213: 3332851928125886425
+    second: Four-Stage Pixel Root Growth_14
+  - first:
+      213: -6317010232084377673
+    second: Four-Stage Pixel Root Growth_15
+  - first:
+      213: 2225953135211132581
+    second: Four-Stage Pixel Root Growth_16
+  - first:
+      213: -8331108787326018490
+    second: Four-Stage Pixel Root Growth_17
+  - first:
+      213: 4875669021563279297
+    second: Four-Stage Pixel Root Growth_18
+  - first:
+      213: 6028579201758006178
+    second: Four-Stage Pixel Root Growth_19
+  - first:
+      213: -8174826600042864157
+    second: Four-Stage Pixel Root Growth_20
+  - first:
+      213: 2595528179727175591
+    second: Four-Stage Pixel Root Growth_21
+  - first:
+      213: -1286126215452152511
+    second: Four-Stage Pixel Root Growth_22
+  - first:
+      213: -1803314621650761374
+    second: Four-Stage Pixel Root Growth_23
+  - first:
+      213: -7037629048310774772
+    second: Four-Stage Pixel Root Growth_24
+  - first:
+      213: 6061361738948934991
+    second: Four-Stage Pixel Root Growth_25
+  - first:
+      213: 2026643048822299976
+    second: Four-Stage Pixel Root Growth_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Four-Stage Pixel Root Growth_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 64
+        width: 2110
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73b4ccb9ea974f50800000000000000
+      internalID: 6865626485634675578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Stage Pixel Root Growth_1
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 257
+        width: 2110
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e888c7dd13eb0d2a0800000000000000
+      internalID: -6714657923030808434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Stage Pixel Root Growth_2
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 439
+        width: 2110
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d2cf669cad9f0342bf3e9a3f9484297
+      internalID: 22700487713887921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Stage Pixel Root Growth_3
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 613
+        width: 2110
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d31fe9a696114504fab1071b79067b02
+      internalID: 5287706860151508651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0b02672440008c1498914ebc5e746a67
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1000.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Four-Stage Pixel Root Growth_0: 6865626485634675578
+      Four-Stage Pixel Root Growth_1: -6714657923030808434
+      Four-Stage Pixel Root Growth_2: 22700487713887921
+      Four-Stage Pixel Root Growth_3: 5287706860151508651
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

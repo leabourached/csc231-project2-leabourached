@@ -1,0 +1,354 @@
+fileFormatVersion: 2
+guid: 42e3dabdf0955e44e91f1d1347da68f0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9214640587935375283
+    second: Corrupted Heart Root Transformation_0
+  - first:
+      213: -5701356843275086249
+    second: Corrupted Heart Root Transformation_1
+  - first:
+      213: -5179361556360306007
+    second: Corrupted Heart Root Transformation_2
+  - first:
+      213: -8370283032278210445
+    second: Corrupted Heart Root Transformation_3
+  - first:
+      213: 1629348868070047650
+    second: Corrupted Heart Root Transformation_4
+  - first:
+      213: 1459645552719447369
+    second: Corrupted Heart Root Transformation_5
+  - first:
+      213: 4860718738995572717
+    second: Corrupted Heart Root Transformation_6
+  - first:
+      213: -3286467331337635550
+    second: Corrupted Heart Root Transformation_7
+  - first:
+      213: -6895587840373733073
+    second: Corrupted Heart Root Transformation_8
+  - first:
+      213: 3215610444388386377
+    second: Corrupted Heart Root Transformation_9
+  - first:
+      213: -6933255714735764593
+    second: Corrupted Heart Root Transformation_10
+  - first:
+      213: -5851372212818103628
+    second: Corrupted Heart Root Transformation_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 61
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Corrupted Heart Root Transformation_0
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 378
+        width: 326
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40273fd4350f1080800000000000000
+      internalID: -9214640587935375283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Heart Root Transformation_1
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 379
+        width: 326
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75698da7826b0e0b0800000000000000
+      internalID: -5701356843275086249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Heart Root Transformation_2
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 382
+        width: 326
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4be45bc7381257b408886aa8b1565109
+      internalID: -5179361556360306007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Heart Root Transformation_3
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 382
+        width: 326
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53facce2c955190429eb2337fb87180c
+      internalID: -8370283032278210445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Heart Root Transformation_4
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 17
+        width: 326
+        height: 346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a0b14f069ece00499ab6029f760dbc9
+      internalID: 1629348868070047650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Heart Root Transformation_5
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 18
+        width: 326
+        height: 346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 391815c9038632c4192d1b8633ce9b31
+      internalID: 1459645552719447369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Heart Root Transformation_6
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 21
+        width: 326
+        height: 346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2adb77fd43945549b5363bc06fe97bb
+      internalID: 4860718738995572717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted Heart Root Transformation_7
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 17
+        width: 326
+        height: 346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00629df62c4ad8c4a975f015dd04512e
+      internalID: -3286467331337635550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f6d3b2814f6e9164987e449c0e8768ac
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1000.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Corrupted Heart Root Transformation_0: -9214640587935375283
+      Corrupted Heart Root Transformation_1: -5701356843275086249
+      Corrupted Heart Root Transformation_2: -5179361556360306007
+      Corrupted Heart Root Transformation_3: -8370283032278210445
+      Corrupted Heart Root Transformation_4: 1629348868070047650
+      Corrupted Heart Root Transformation_5: 1459645552719447369
+      Corrupted Heart Root Transformation_6: 4860718738995572717
+      Corrupted Heart Root Transformation_7: -3286467331337635550
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -116,6 +116,7 @@ public class LanternController : MonoBehaviour
 
         StopBurst();
 
+        // Existing Shadow Drainer attack.
         bool hit = ShadowDrainer.HitNearby(
             this,
             lanternAttackRange
@@ -124,12 +125,21 @@ public class LanternController : MonoBehaviour
         if (hit)
             RestoreLantern();
 
-        // Activate nearby magical platforms.
+        // Existing magical platforms.
         LanternPlatform.ActivateNearby(
             transform.position,
             platformActivationRange
         );
 
+        // NEW: Cleanse boss ground corruption.
+        if (GroundCorruption.Active != null)
+        {
+            GroundCorruption.Active.Clear();
+
+            Debug.Log("Ground corruption cleansed!");
+        }
+
+        // Existing lantern light burst.
         if (lanternLight != null)
             burstRoutine = StartCoroutine(LightBurst());
     }
@@ -215,7 +225,6 @@ public class LanternController : MonoBehaviour
             lanternAttackRange
         );
 
-        // Magical platform activation range.
         Gizmos.color = Color.cyan;
 
         Gizmos.DrawWireSphere(
